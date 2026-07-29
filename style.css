@@ -1,0 +1,709 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background:#f5f5f5;
+}
+
+/* =======================
+   MENÚ
+======================= */
+
+header{
+
+    background:#B55434;
+    color:white;
+    padding:20px;
+    text-align:center;
+
+    position:sticky;
+    top:0;
+    z-index:1000;
+
+    box-shadow:0 5px 15px rgba(0,0,0,.15);
+}
+
+
+.logo h1{
+    font-size:48px;
+    margin-bottom:15px;
+}
+
+nav{
+    display:flex;
+    justify-content:center;
+    gap:40px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    font-weight:bold;
+    font-size:18px;
+    transition:.3s;
+}
+
+nav a:hover{
+    color:#FFD27F;
+}
+
+/* =======================
+   HERO
+======================= */
+
+.hero{
+    width:95%;
+    height:450px;
+    margin:20px auto;
+    border-radius:25px;
+    overflow:hidden;
+
+    background-image:
+    linear-gradient(rgba(0,0,0,.35),
+    rgba(0,0,0,.35)),
+    url("imagenes/Granada.jpg");
+
+    background-size:cover;
+    background-position:center;
+
+    display:flex;
+    align-items:center;
+}
+
+.hero-texto{
+    margin-left:70px;
+    color:white;
+}
+
+.hero-texto h2{
+    font-size:52px;
+    max-width:700px;
+    margin-bottom:30px;
+}
+
+.hero-texto input{
+    width:800px;
+    max-width:90%;
+    padding:20px;
+    border:none;
+    border-radius:15px;
+    font-size:24px;
+}
+
+/* =======================
+   CATEGORÍAS
+======================= */
+
+.categorias{
+    width:95%;
+    margin:30px auto;
+
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:25px;
+}
+
+.categoria-card{
+    background:white;
+    border-radius:20px;
+    padding:30px;
+    text-align:center;
+    text-decoration:none;
+    color:black;
+
+    box-shadow:0 5px 15px rgba(0,0,0,.15);
+
+    transition:.3s;
+}
+
+.categoria-card:hover{
+    transform:translateY(-8px);
+}
+
+.categoria-card h3{
+    font-size:60px;
+    margin-bottom:15px;
+}
+
+.categoria-card p{
+    font-size:24px;
+    font-weight:bold;
+}
+
+/* =======================
+   DESTINOS
+======================= */
+
+.destacados{
+    width:95%;
+    margin:40px auto;
+}
+
+.destacados h2{
+    margin-bottom:20px;
+    font-size:36px;
+}
+
+.destinos-grid{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:25px;
+}
+
+.destino-card{
+    background:white;
+    border-radius:20px;
+    overflow:hidden;
+
+    box-shadow:0 5px 15px rgba(0,0,0,.15);
+
+    transition:.3s;
+}
+
+.destino-card:hover{
+    transform:translateY(-8px);
+}
+
+.destino-card img{
+    width:100%;
+    height:250px;
+    object-fit:cover;
+}
+
+.destino-card h3{
+    padding:20px;
+    text-align:center;
+    font-size:30px;
+}
+
+/* =======================
+   RESPONSIVE
+======================= */
+
+@media(max-width:900px){
+
+    .categorias{
+        grid-template-columns:1fr 1fr;
+    }
+
+    .destinos-grid{
+        grid-template-columns:1fr;
+    }
+
+    .hero-texto h2{
+        font-size:35px;
+    }
+
+    .hero-texto{
+        margin-left:25px;
+    }
+}
+/* =======================
+   ESTADÍSTICAS
+======================= */
+
+.estadisticas{
+    width:95%;
+    margin:60px auto;
+
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    flex-wrap:wrap;
+}
+
+.dato{
+    background:white;
+    padding:30px;
+    min-width:250px;
+
+    border-radius:20px;
+
+    text-align:center;
+
+    box-shadow:0 5px 15px rgba(0,0,0,.15);
+
+    transition:.3s;
+}
+
+.dato:hover{
+    transform:translateY(-8px);
+}
+
+.dato h2{
+    color:#B55434;
+    font-size:48px;
+    margin-bottom:10px;
+}
+
+.dato p{
+    font-size:18px;
+    font-weight:bold;
+}
+
+/* =======================
+   INFORMACIÓN
+======================= */
+
+.info{
+    width:90%;
+    max-width:1000px;
+
+    margin:60px auto;
+
+    text-align:center;
+}
+
+.info h2{
+    font-size:38px;
+    color:#B55434;
+
+    margin-bottom:25px;
+}
+
+.info p{
+    font-size:20px;
+    line-height:1.8;
+
+    margin-bottom:20px;
+}
+
+/* =======================
+   FOOTER
+======================= */
+
+footer{
+    background:#B55434;
+
+    color:white;
+
+    text-align:center;
+
+    padding:40px 20px;
+
+    margin-top:60px;
+}
+
+footer h3{
+    font-size:32px;
+    margin-bottom:10px;
+}
+
+footer p{
+    margin:10px 0;
+}
+
+/* =======================
+   RESPONSIVE EXTRA
+======================= */
+
+@media(max-width:768px){
+
+    .estadisticas{
+        flex-direction:column;
+        align-items:center;
+    }
+
+    .dato{
+        width:90%;
+    }
+
+    .info h2{
+        font-size:30px;
+    }
+
+    .info p{
+        font-size:18px;
+    }
+} 
+
+/* =======================
+   GALERÍA
+======================= */
+
+.galeria{
+    width:95%;
+    margin:60px auto;
+}
+
+.galeria h2{
+    text-align:center;
+    font-size:40px;
+    color:#B55434;
+    margin-bottom:30px;
+}
+
+.galeria-grid{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:20px;
+}
+
+.galeria-grid img{
+    width:100%;
+    height:250px;
+    object-fit:cover;
+
+    border-radius:20px;
+
+    box-shadow:0 5px 15px rgba(0,0,0,.15);
+
+    transition:.3s;
+}
+
+.galeria-grid img:hover{
+    transform:scale(1.03);
+}
+
+/* =======================
+   MAPA
+======================= */
+
+.mapa{
+    width:95%;
+    margin:60px auto;
+}
+
+.mapa h2{
+    text-align:center;
+    font-size:40px;
+    color:#B55434;
+    margin-bottom:30px;
+}
+
+.mapa iframe{
+    width:100%;
+    height:500px;
+
+    border:none;
+
+    border-radius:20px;
+
+    box-shadow:0 5px 15px rgba(0,0,0,.15);
+}
+
+/* =======================
+   CONTACTO
+======================= */
+
+.contacto{
+    width:90%;
+    max-width:800px;
+
+    margin:60px auto;
+
+    text-align:center;
+}
+
+.contacto h2{
+    font-size:40px;
+    color:#B55434;
+    margin-bottom:30px;
+}
+
+.contacto form{
+    display:flex;
+    flex-direction:column;
+    gap:15px;
+}
+
+.contacto input,
+.contacto textarea{
+    padding:18px;
+
+    border:none;
+
+    border-radius:15px;
+
+    font-size:16px;
+
+    box-shadow:0 5px 15px rgba(0,0,0,.15);
+}
+
+.contacto textarea{
+    min-height:150px;
+    resize:none;
+}
+
+.contacto button{
+    background:#B55434;
+    color:white;
+
+    border:none;
+
+    border-radius:15px;
+
+    padding:18px;
+
+    font-size:18px;
+    font-weight:bold;
+
+    cursor:pointer;
+
+    transition:.3s;
+}
+
+.contacto button:hover{
+    background:#8F4328;
+}
+
+/* =======================
+   RESPONSIVE FINAL
+======================= */
+
+@media(max-width:900px){
+
+    .galeria-grid{
+        grid-template-columns:1fr;
+    }
+
+    .mapa iframe{
+        height:350px;
+    }
+
+    .contacto{
+        width:95%;
+    }
+}
+/* =======================
+TARJETAS CLICKEABLES
+======================= */
+
+.destino-card{
+text-decoration:none;
+color:black;
+display:block;
+}
+
+.destino-card:hover{
+color:black;
+transform:translateY(-8px);
+}
+
+/* TITULOS DE DESTINOS */
+
+.destino-card h3{
+color:#222;
+}
+
+/* SOMBRA MÁS SUAVE */
+
+.destino-card{
+box-shadow:0 8px 20px rgba(0,0,0,.12);
+}
+
+/* =======================
+   BOTÓN VOLVER ARRIBA
+======================= */
+
+#btnArriba{
+
+    position:fixed;
+
+    bottom:25px;
+    right:25px;
+
+    width:55px;
+    height:55px;
+
+    border:none;
+
+    border-radius:50%;
+
+    background:#B55434;
+
+    color:white;
+
+    font-size:24px;
+
+    cursor:pointer;
+
+    display:none;
+
+    z-index:9999;
+
+    box-shadow:0 5px 15px rgba(0,0,0,.25);
+
+    transition:.3s;
+}
+
+#btnArriba:hover{
+
+    background:#8F4328;
+
+    transform:scale(1.1);
+
+}
+
+/* =======================
+   TESTIMONIOS
+======================= */
+
+.testimonios{
+
+    width:95%;
+    margin:70px auto;
+
+}
+
+.testimonios h2{
+
+    text-align:center;
+    color:#B55434;
+    font-size:40px;
+    margin-bottom:40px;
+
+}
+
+.testimonios-grid{
+
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:25px;
+
+}
+
+.testimonio{
+
+    background:white;
+
+    padding:30px;
+
+    border-radius:20px;
+
+    text-align:center;
+
+    box-shadow:0 5px 15px rgba(0,0,0,.15);
+
+    transition:.3s;
+
+}
+
+.testimonio:hover{
+
+    transform:translateY(-10px);
+
+}
+
+.testimonio p{
+
+    font-size:18px;
+    line-height:1.7;
+    margin-bottom:20px;
+
+}
+
+.testimonio h4{
+
+    font-size:24px;
+    margin-bottom:10px;
+
+}
+
+.testimonio span{
+
+    color:#666;
+    font-weight:bold;
+
+}
+
+@media(max-width:900px){
+
+    .testimonios-grid{
+
+        grid-template-columns:1fr;
+
+    }
+
+}
+
+/* =======================
+   VISOR DE IMÁGENES
+======================= */
+
+.visor-imagen{
+
+    display:none;
+
+    position:fixed;
+
+    top:0;
+    left:0;
+
+    width:100%;
+    height:100%;
+
+    background:rgba(0,0,0,.9);
+
+    z-index:99999;
+
+    justify-content:center;
+    align-items:center;
+
+}
+
+.visor-imagen img{
+
+    max-width:85%;
+    max-height:85%;
+
+    border-radius:20px;
+
+    box-shadow:0 0 30px rgba(255,255,255,.3);
+
+    animation:zoom .3s ease;
+
+}
+
+#cerrarImagen{
+
+    position:absolute;
+
+    top:20px;
+    right:35px;
+
+    color:white;
+
+    font-size:50px;
+
+    cursor:pointer;
+
+}
+
+@keyframes zoom{
+
+    from{
+
+        transform:scale(.7);
+        opacity:0;
+
+    }
+
+    to{
+
+        transform:scale(1);
+        opacity:1;
+
+    }
+
+} 
+
+/* =======================
+   MENSAJE FORMULARIO
+======================= */
+
+#mensajeExito{
+
+    margin-top:15px;
+
+    color:green;
+
+    font-size:18px;
+
+    font-weight:bold;
+
+}
